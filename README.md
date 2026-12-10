@@ -6,10 +6,11 @@
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Sensory_Datasets-FFD21E)](https://huggingface.co/spacejourney)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22756473.svg)](https://doi.org/10.5281/zenodo.22756473)
 [![Space Journey MCP connector](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
+[![Wikidata Entity](https://img.shields.io/badge/Wikidata-Q141455396-006699)](https://www.wikidata.org/wiki/Q141455396)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-006699)](https://spacelabdevteam-hub.github.io/the-sensory-atlas-prototype/)
 
-An open-source, zero-bundler **Three.js r170 ES Modules** isometric 3D spatial viewer developed by **[Space Lab](https://www.spacelab.network/)** for **[Space Journey](https://spacejourney.app/)** — the platform for contemplative tourism, acoustic wellbeing, and slow urban exploration.
+An open-source, zero-bundler **Three.js r170 ES Modules** isometric 3D spatial viewer developed by **[Space Lab](https://www.spacelab.network/)** for **[Space Journey](https://spacejourney.app/)** ([Wikidata `Q141455396`](https://www.wikidata.org/wiki/Q141455396)) — the platform for contemplative tourism, acoustic wellbeing, and slow urban exploration.
 
 Connected live to our open **FAIR Sensory Impact Score (SIS)** benchmarks across **Rome, Paris, and London**, this prototype translates real ambient sound pressure (`dB` vs. **WHO 53 dB Lden**), golden-hour solar windows, and **ESA Copernicus DEM GLO-90** satellite elevation into an interactive 3D Solarpunk sanctuary experience.
 
@@ -46,9 +47,9 @@ Explore the production Space Journey ecosystem:
 * **[Live 3D Sensory Atlas (Rome Pilot)](https://spacejourney.app/play/roma-atlas/)** — Full interactive isometric playable exploring acoustic refuges in Rome.
 * **[Roman Forum Viewer](https://spacejourney.app/play/foro-romano/)** — Spatial reconstruction prototype with real-time camera controls.
 * **[Sensory Earth (3D Audio & Atmosphere Globe)](https://spacejourney.app/earth/)** — Interactive global soundscape portal across 227 territories.
-* **[Sensory Itinerary Planner](https://spacejourney.app/en/itinerary-planner/)** — Human-paced itinerary builder balancing culture and calm *(also in [Español](https://spacejourney.app/planificador-de-viajes/) & [Português](https://spacejourney.app/pt-br/planejador-de-viagens/))*.
-* **[AI Journey Assistant & Sensory Copilot](https://spacejourney.app/en/ai-journey-assistant/)** — Conversational AI guide for unhurried routes *(also in [Español](https://spacejourney.app/ai-journey-assistant/) & [Português](https://spacejourney.app/pt-br/ai-journey-assistant/))*.
-* **[Space Journey Trip Saver Extension](https://spacejourney.app/en/travel-extension-chrome-safari/)** — Organize stays, experiences, and maps without 40-tab fatigue *(also in [Español](https://spacejourney.app/extension-viajes-chrome-safari/) & [Português](https://spacejourney.app/pt-br/extensao-de-viagem-chrome-safari/))*.
+* **[Sensory Itinerary Planner](https://spacejourney.app/en/itinerary-planner/)** — Human-paced itinerary builder balancing culture and calm *(also in [Español](https://spacejourney.app/planificador-de-viajes/) & [Português](https://spacejourney.app/pt-br/planejador-de-viagens/))* .
+* **[AI Journey Assistant & Sensory Copilot](https://spacejourney.app/en/ai-journey-assistant/)** — Conversational AI guide for unhurried routes *(also in [Español](https://spacejourney.app/ai-journey-assistant/) & [Português](https://spacejourney.app/pt-br/ai-journey-assistant/))* .
+* **[Space Journey Trip Saver Extension](https://spacejourney.app/en/travel-extension-chrome-safari/)** — Organize stays, experiences, and maps without 40-tab fatigue *(also in [Español](https://spacejourney.app/extension-viajes-chrome-safari/) & [Português](https://spacejourney.app/pt-br/extensao-de-viagem-chrome-safari/))* .
 
 ---
 
@@ -59,8 +60,11 @@ All acoustic, luminous, and topographic metrics rendered in this viewer are open
 * **Unified GitHub Benchmark Repo:** [spacelabdevteam-hub/sensory-impact-score-datasets](https://github.com/spacelabdevteam-hub/sensory-impact-score-datasets)
 * **Rome Benchmark:** [spacejourney/rome-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/rome-sensory-impact-dataset)
 * **Paris Benchmark:** [spacejourney/paris-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/paris-sensory-impact-dataset)
-* **London Benchmark:** [spacejourney/london-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/london-sensory-impact-dataset)
+* **London Benchmark (SIS v1.1):** [spacejourney/london-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/london-sensory-impact-dataset)
+* **New York City Benchmark (SIS v1.1):** [spacejourney/new-york-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset)
 * **Global 6-Capital Benchmark (94 Sanctuaries):** [spacejourney/global-sensory-impact-benchmark](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark)
+* **Machine-Readable AI Manifest (`llms.txt`):** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt)
+* **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
 
 ```python
 from datasets import load_dataset
