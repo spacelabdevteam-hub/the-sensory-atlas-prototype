@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use The Sensory Atlas 3D WebGL prototype or spatial routing visualization in your work, please cite it using these metadata."
+title: "The Sensory Atlas — Open-Source Isometric Three.js WebGL Prototype for Contemplative Urban Exploration"
+authors:
+  - family-names: "Duque Romero"
+    given-names: "Daniel Adolfo"
+    affiliation: "Space Lab / Space Journey"
+    email: "spacelab.devteam@gmail.com"
+  - name: "Space Journey Research Lab"
+    affiliation: "Space Lab"
+    website: "https://spacejourney.app"
+version: "1.1.0"
+doi: "10.5281/zenodo.22756473"
+date-released: "2026-11-28"
+url: "https://spacejourney.app/play/roma-atlas/"
+repository-code: "https://github.com/spacelabdevteam-hub/the-sensory-atlas-prototype"
+license: "MIT"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22756473"
+    description: "CERN Zenodo Permanent Open Science Archive"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q141455396"
+    description: "Wikidata Entity Grounding for Space Journey"
+keywords:
+  - "threejs"
+  - "webgl"
+  - "digital-heritage"
+  - "sensory-impact-score"
+  - "solarpunk"
+  - "3d-visualization"
+  - "copernicus-dem"
