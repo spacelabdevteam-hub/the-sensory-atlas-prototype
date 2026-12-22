@@ -5,7 +5,6 @@ authors:
   - family-names: "Duque Romero"
     given-names: "Daniel Adolfo"
     affiliation: "Space Lab / Space Journey"
-    email: "spacelab.devteam@gmail.com"
   - name: "Space Journey Research Lab"
     affiliation: "Space Lab"
     website: "https://spacejourney.app"
@@ -19,9 +18,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.22756473"
     description: "CERN Zenodo Permanent Open Science Archive"
-  - type: url
-    value: "https://www.wikidata.org/wiki/Q141455396"
-    description: "Wikidata Entity Grounding for Space Journey"
 keywords:
   - "threejs"
   - "webgl"

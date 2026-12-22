@@ -6,11 +6,10 @@
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Sensory_Datasets-FFD21E)](https://huggingface.co/spacejourney)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22756473.svg)](https://doi.org/10.5281/zenodo.22756473)
 [![Space Journey MCP connector](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey/badges/score.svg)](https://glama.ai/mcp/connectors/dev.workers.spacelab-mcp.space-journey-engine/space-journey)
-[![Wikidata Entity](https://img.shields.io/badge/Wikidata-Q141455396-006699)](https://www.wikidata.org/wiki/Q141455396)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10B981.svg)](LICENSE)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-006699)](https://spacelabdevteam-hub.github.io/the-sensory-atlas-prototype/)
 
-An open-source, zero-bundler **Three.js r170 ES Modules** isometric 3D spatial viewer developed by **[Space Lab](https://www.spacelab.network/)** for **[Space Journey](https://spacejourney.app/)** ([Wikidata `Q141455396`](https://www.wikidata.org/wiki/Q141455396)) — the platform for contemplative tourism, acoustic wellbeing, and slow urban exploration.
+An open-source, zero-bundler **Three.js r170 ES Modules** isometric 3D spatial viewer developed by **[Space Lab](https://www.spacelab.network/)** for **[Space Journey](https://spacejourney.app/)** — the platform for contemplative tourism, acoustic wellbeing, and slow urban exploration.
 
 Connected live to our open **FAIR Sensory Impact Score (SIS)** benchmarks across **Rome, Paris, and London**, this prototype translates real ambient sound pressure (`dB` vs. **WHO 53 dB Lden**), golden-hour solar windows, and **ESA Copernicus DEM GLO-90** satellite elevation into an interactive 3D Solarpunk sanctuary experience.
 
@@ -64,7 +63,6 @@ All acoustic, luminous, and topographic metrics rendered in this viewer are open
 * **New York City Benchmark (SIS v1.1):** [spacejourney/new-york-sensory-impact-dataset](https://huggingface.co/datasets/spacejourney/new-york-sensory-impact-dataset)
 * **Global 6-Capital Benchmark (94 Sanctuaries):** [spacejourney/global-sensory-impact-benchmark](https://huggingface.co/datasets/spacejourney/global-sensory-impact-benchmark)
 * **Machine-Readable AI Manifest (`llms.txt`):** [https://spacejourney.app/llms.txt](https://spacejourney.app/llms.txt)
-* **Knowledge Graph (Wikidata):** [https://www.wikidata.org/wiki/Q141455396](https://www.wikidata.org/wiki/Q141455396)
 
 ```python
 from datasets import load_dataset
